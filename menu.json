@@ -1,29 +1,33 @@
 {
-  "weekOf": "2026-11-16",
+  "weekOf": "2026-12-07",
   "days": {
     "mon": {
-      "dinner": "Out: pizza",
-      "notes": "Nothing to cook."
+      "dinner": "Tortellini and shells with marinara and broccoli",
+      "notes": "Quick. Ready early. Cook the shells separately to stretch the tortellini. Parmesan on top."
     },
     "tue": {
-      "dinner": "Burrito bowls: rice, black beans, corn, salsa",
-      "notes": "Quick. Ready early."
+      "dinner": "Comforting noodle soup with tofu",
+      "notes": "Doctor's Kitchen p. 148, doubled. Use ramen noodles (skip the seasoning packet), veg stock, and cubed tofu. About 25 minutes."
     },
     "wed": {
-      "dinner": "Crispy gnocchi with white beans, spinach and lemon",
-      "notes": "Soft and easy to chew. Good night for a real cook."
+      "dinner": "Mexican black bean chilli bowls over brown rice",
+      "notes": "Doctor's Kitchen p. 171. About 15 minutes. Cook the rice and a pound of lentils earlier in the day. Use 2 cans of black beans."
     },
     "thu": {
-      "dinner": "Pesto tortellini with sautéed spinach and white beans",
-      "notes": "About 15 minutes."
+      "dinner": "Meatless meatballs with spaghetti and carrot ribbons",
+      "notes": "Doctor's Kitchen p. 204. Oven is out: cook the meatballs in the air fryer at 400°F in batches. Marinara on the side."
     },
     "fri": {
-      "dinner": "Build-your-own taco bar",
-      "notes": "Scales for a big group. Pasta bar is the alternative."
+      "dinner": "Mediterranean cod one-pot",
+      "notes": "Doctor's Kitchen p. 197. Use the pre-cooked lentils and vegetable stock. 1 lb cod."
     },
     "sat": {
-      "dinner": "Pizza night (or something simple)",
-      "notes": "Still open."
+      "dinner": "Butternut massaman curry over brown rice",
+      "notes": "Doctor's Kitchen p. 203. Stir in a can of chickpeas. Olive oil instead of coconut oil, water instead of stock."
+    },
+    "sun": {
+      "dinner": "Black bean tacos with grilled apple",
+      "notes": "Doctor's Kitchen p. 167, doubled. Apple instead of nectarine. Tomato paste, chili powder and smoked paprika instead of ancho. Soft tortillas."
     }
   }
 }
