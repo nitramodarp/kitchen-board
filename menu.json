@@ -1,33 +1,33 @@
 {
-  "weekOf": "2026-12-07",
+  "weekOf": "2026-12-14",
   "days": {
     "mon": {
-      "dinner": "Tortellini and shells with marinara and broccoli",
-      "notes": "Quick. Ready early. Cook the shells separately to stretch the tortellini. Parmesan on top."
+      "dinner": "Sweet potato and black bean quesadillas with corn",
+      "notes": "Quick, about 20 minutes. Serve with salsa and sweet corn. Soft and easy."
     },
     "tue": {
-      "dinner": "Burgers (beef or veggie) with corn",
-      "notes": "Easy night. Burgers and buns from the freezer, sweet corn on the side."
+      "dinner": "Crispy gnocchi with broccoli and parmesan",
+      "notes": "Cast iron. Brown the gnocchi, add steamed broccoli, finish with parmesan."
     },
     "wed": {
-      "dinner": "Mexican black bean chilli bowls over brown rice",
-      "notes": "Doctor's Kitchen p. 171. About 15 minutes. Cook the rice and a pound of lentils earlier in the day. Use 2 cans of black beans."
+      "dinner": "Veggie fried rice with eggs",
+      "notes": "Quick. Cook the brown rice earlier in the day or the night before. Scramble the eggs in at the end."
     },
     "thu": {
-      "dinner": "Meatless meatballs with spaghetti and carrot ribbons",
-      "notes": "Doctor's Kitchen p. 204. Oven is out: cook the meatballs in the air fryer at 400°F in batches. Marinara on the side."
+      "dinner": "Nuggets and tots with corn",
+      "notes": "Easy freezer night. Air fryer for the nuggets and tots, corn or green beans on the side."
     },
     "fri": {
-      "dinner": "Mediterranean cod one-pot",
-      "notes": "Doctor's Kitchen p. 197. Use the pre-cooked lentils and vegetable stock. 1 lb cod."
+      "dinner": "Black bean tacos with corn and avocado",
+      "notes": "Doctor's Kitchen p. 167. Skip the grilled nectarine: use corn and avocado instead."
     },
     "sat": {
-      "dinner": "Butternut massaman curry over brown rice",
-      "notes": "Doctor's Kitchen p. 203. Stir in a can of chickpeas. Olive oil instead of coconut oil, water instead of stock."
+      "dinner": "Pea and beetroot risotto",
+      "notes": "Doctor's Kitchen p. 183. Stovetop, so a good weekend cook. Stir in parmesan at the end."
     },
     "sun": {
-      "dinner": "Leftovers night",
-      "notes": "Curry and chilli leftovers. Freezer staples as backup."
+      "dinner": "Breakfast for dinner",
+      "notes": "Scrambled eggs, toast and fruit. Freezer staples as backup."
     }
   }
 }
