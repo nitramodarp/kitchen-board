@@ -1,33 +1,33 @@
 {
-  "weekOf": "2026-12-14",
+  "weekOf": "2026-12-21",
   "days": {
     "mon": {
-      "dinner": "Sweet potato and black bean quesadillas with corn",
-      "notes": "Quick, about 20 minutes. Serve with salsa and sweet corn. Soft and easy."
+      "dinner": "Tortellini with frozen veg",
+      "notes": "About 15 minutes. Olive oil, garlic and parmesan."
     },
     "tue": {
-      "dinner": "Crispy gnocchi with broccoli and parmesan",
-      "notes": "Cast iron. Brown the gnocchi, add steamed broccoli, finish with parmesan."
+      "dinner": "Burgers and tots with salad",
+      "notes": "Air fryer for the tots. Veggie burger for the vegetarian."
     },
     "wed": {
-      "dinner": "Veggie fried rice with eggs",
-      "notes": "Quick. Cook the brown rice earlier in the day or the night before. Scramble the eggs in at the end."
+      "dinner": "Slow-cooker lentil daal over couscous",
+      "notes": "Doctor's Kitchen p. 207. 10 minutes of prep in the morning. Couscous takes 5 minutes."
     },
     "thu": {
-      "dinner": "Nuggets and tots with corn",
-      "notes": "Easy freezer night. Air fryer for the nuggets and tots, corn or green beans on the side."
+      "dinner": "Pasta bar",
+      "notes": "Boil pasta, warm the marinara, steam broccoli. Everyone builds their own."
     },
     "fri": {
-      "dinner": "Black bean tacos with corn and avocado",
-      "notes": "Doctor's Kitchen p. 167. Skip the grilled nectarine: use corn and avocado instead."
+      "dinner": "Christmas: leftovers and grazing",
+      "notes": "No cooking. Nuggets and tots as backup."
     },
     "sat": {
-      "dinner": "Pea and beetroot risotto",
-      "notes": "Doctor's Kitchen p. 183. Stovetop, so a good weekend cook. Stir in parmesan at the end."
+      "dinner": "Bean and corn tacos",
+      "notes": "Warm black beans, corn and salsa. Tortillas, cheese and avocado on the side."
     },
     "sun": {
-      "dinner": "Breakfast for dinner",
-      "notes": "Scrambled eggs, toast and fruit. Freezer staples as backup."
+      "dinner": "Egg and cheese bagel sandwiches",
+      "notes": "Scrambled eggs, cheese, bagels, fruit on the side."
     }
   }
 }
