@@ -1,33 +1,33 @@
 {
-  "weekOf": "2026-12-21",
+  "weekOf": "2026-12-28",
   "days": {
     "mon": {
       "dinner": "Tortellini with frozen veg",
-      "notes": "About 15 minutes. Olive oil, garlic and parmesan."
+      "notes": "No shopping needed. About 15 minutes. Olive oil, garlic and parmesan. Nuggets and tots as backup."
     },
     "tue": {
-      "dinner": "Burgers and tots with salad",
-      "notes": "Air fryer for the tots. Veggie burger for the vegetarian."
+      "dinner": "Pressure cooker lentil vegetable soup",
+      "notes": "10 minutes hands-on, about 40 total. Toast or bagels on the side. Save a bowl to reheat for whoever eats late."
     },
     "wed": {
-      "dinner": "Slow-cooker lentil daal over couscous",
-      "notes": "Doctor's Kitchen p. 207. Dal in the slow cooker in the morning (urad dal). Tarka is a 10-minute pan job at dinner. Couscous takes 5 minutes."
+      "dinner": "Leftover soup and cheese quesadillas",
+      "notes": "About 10 minutes. Reheat the soup, quesadillas in the cast iron."
     },
     "thu": {
-      "dinner": "Pasta bar",
-      "notes": "Boil pasta, warm the marinara, steam broccoli. Everyone builds their own."
+      "dinner": "Build-your-own tortilla pizzas",
+      "notes": "New Year's Eve. Air fryer or cast iron, about 4 minutes each. Marinara on the side. Salad."
     },
     "fri": {
-      "dinner": "Christmas: leftovers and grazing",
-      "notes": "No cooking. Nuggets and tots as backup."
+      "dinner": "Black-eyed peas and greens over brown rice",
+      "notes": "New Year's Day. About 15 minutes hands-on. Rice in the pressure cooker, about 25 minutes."
     },
     "sat": {
-      "dinner": "Bean and corn tacos",
-      "notes": "Warm black beans, corn and salsa. Tortillas, cheese and avocado on the side."
+      "dinner": "Burgers and sweet potato fries",
+      "notes": "Air fryer fries. Veggie burger for the vegetarian. About 20 minutes."
     },
     "sun": {
-      "dinner": "Egg and cheese bagel sandwiches",
-      "notes": "Scrambled eggs, cheese, bagels, fruit on the side."
+      "dinner": "Black bean and corn tacos",
+      "notes": "Warm the beans and corn. Tortillas, cheese, salsa and avocado on the side."
     }
   }
 }
